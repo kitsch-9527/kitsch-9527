@@ -8,7 +8,7 @@
 
 [![WinIR Analyzer 桌面端展示合成的 Windows 服务清单，包含运行状态、启动类型和账户](https://raw.githubusercontent.com/kitsch-9527/winir-analyzer/main/docs/images/service-inventory.png)](https://github.com/kitsch-9527/winir-analyzer)
 
-想先试一下分析端，可以打开仓库自带的服务清单，搜索 ，查看样本中哪些服务已停止。[合成样例](https://github.com/kitsch-9527/winir-analyzer/tree/HEAD/examples/service-inventory)
+想先试一下分析端，可以打开仓库自带的服务清单，搜索 `Stopped`，查看样本中哪些服务已停止。[合成样例](https://github.com/kitsch-9527/winir-analyzer/tree/HEAD/examples/service-inventory)
 
 ## 离线还原 Windows 事件日志
 
