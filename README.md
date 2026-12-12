@@ -1,6 +1,16 @@
 # 你好，我是 kitsch
 
-我做全栈开发，也用 Go 和 Rust 写 Windows 取证工具。我关注两个具体问题：怎样把现场数据带回来，以及怎样在另一台机器上读懂它。
+我做全栈开发，用 Kotlin 写 Android 摄影工具，也用 Go 和 Rust 做 Windows 应急采集与离线取证。
+
+## 影渡 · CamFerry
+
+<a href="https://github.com/kitsch-9527/camferry"><img align="right" width="88" src="https://raw.githubusercontent.com/kitsch-9527/camferry/main/site/images/icon.png" alt="影渡应用图标"></a>
+
+拍完照，手机连上相机或无线 SD 卡的 Wi-Fi，就能用 [影渡](https://github.com/kitsch-9527/camferry) 挑选原片、批量导入。断开连接后，仍能在手机上离线浏览已导入的照片。
+
+我在 Panasonic GX85、Sony α7S（一代）和 ez Share 无线 SD 卡上验证了导入和离线浏览。影渡支持 Android 8.0 及以上版本。
+
+[下载最新版](https://github.com/kitsch-9527/camferry/releases/latest) · [查看官网](https://kitsch-9527.github.io/camferry/) · [接入新设备](https://github.com/kitsch-9527/camferry/blob/main/docs/plugin-implementation.md)
 
 ## Windows 应急采集与分析
 
@@ -8,7 +18,7 @@
 
 [![WinIR Analyzer 桌面端展示合成的 Windows 服务清单，包含运行状态、启动类型和账户](https://raw.githubusercontent.com/kitsch-9527/winir-analyzer/main/docs/images/service-inventory.png)](https://github.com/kitsch-9527/winir-analyzer)
 
-想先试一下分析端，可以打开仓库自带的服务清单，搜索 `Stopped`，查看样本中哪些服务已停止。[合成样例](https://github.com/kitsch-9527/winir-analyzer/tree/HEAD/examples/service-inventory)
+在分析端打开[服务清单合成样例](https://github.com/kitsch-9527/winir-analyzer/tree/HEAD/examples/service-inventory)，搜索 `Stopped`，就能看到样例中已停止的服务。
 
 ## 离线还原 Windows 事件日志
 
